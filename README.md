@@ -10,7 +10,7 @@ Small particles simulation sandbox with physics. Created using Pygame.
 
 [Force field demo video #3](https://files.catbox.moe/nx7u9p.mp4)
 
-### ⭐ Feautures
+### ⭐ Features
 * Multiple particles creation with collision physics
 * Gravity mode
 * Force field mode for particles (with an option to increase/decrease Force field radius and Force value)
